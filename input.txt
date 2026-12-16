@@ -1,0 +1,4 @@
+This is a sample document file. It has multiple lines.
+This Python statement prints the value of the name variable.
+It prints twice—once inside the formatted string.
+And once again right after it.
