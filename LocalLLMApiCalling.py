@@ -1,7 +1,6 @@
 import ollama
 
 def call_local_llm(prompt):
-
     # response = ollama.chat(
     #     model="llama3.2",
     #     messages=[

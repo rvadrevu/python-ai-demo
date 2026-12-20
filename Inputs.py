@@ -1,7 +1,5 @@
 # Inputs & File Handling
 
-# print("Let's take input and print it")
-
 # name=input("Enter your name: ")
 
 # print(f"Hi, {name}", name)
