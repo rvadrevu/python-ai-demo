@@ -16,7 +16,6 @@ def process_upper(FileInput):
 
 
 # Open the file
-
 fileName = input("Enter the File Name: ")
 
 file=open(f"{fileName}","r")
@@ -31,8 +30,3 @@ if len(content) <= 100:
     print("Lower Case Content: ", process_lower(content))
 else:
     print("Upper Case Content: ", process_upper(content))
-
-# file=open(fileName,"r")
-# content = file.read()
-
-# print(content)
